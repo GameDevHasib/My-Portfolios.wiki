@@ -28,3 +28,9 @@ I'm proud to present my latest creation, "[Terror of Nightmare](https://game-dev
 > ![Broken Bridge](https://user-images.githubusercontent.com/130881864/232264266-d3bd1184-32d0-49d6-a094-c8ff6a0652d9.JPG)
 > * Broken Bridge\
 > "Additionally, I created an atmospheric evening-themed game environment to showcase my versatility and skill in designing environments for different times of day."
+
+## Project 05
+
+> ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
+> * Infernal Ritual\
+> "A gripping horror puzzle game set in a sinister world, where players must use their wits and survival instincts to overcome demonic forces and unravel the dark mysteries surrounding an ancient ritual."
