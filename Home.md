@@ -41,9 +41,9 @@ I'm proud to present my latest creation, "[Terror of Nightmare](https://game-dev
 > * Project Escape\
 > "Experience "[Project Escape](https://game-dev-hasib.itch.io/project-escape)" - A thrilling action-packed game where your reflexes and strategy are put to the ultimate test.
 
-> In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll embark on a heart-pounding adventure as you run, collect coins, and outsmart a relentless ghost hot on your trail. Every move counts in this immersive experience where danger lurks around every corner. Can you outsmart the specter and emerge victorious?
+In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll embark on a heart-pounding adventure as you run, collect coins, and outsmart a relentless ghost hot on your trail. Every move counts in this immersive experience where danger lurks around every corner. Can you outsmart the specter and emerge victorious?
 
-> Features:
+Features:
 > **Speed Boosts:** Unleash bursts of speed to outrun the ghost and navigate the landscape faster than ever.
 > **Magnetic Coins:** Harness magnetic powers to attract nearby coins, making collection effortless and rewarding.
 > **Angel Guardians:** Encounter angelic allies throughout your journey. Each angel you meet grants you the ability to temporarily banish the haunting entity, giving you a chance to escape and strategize.
