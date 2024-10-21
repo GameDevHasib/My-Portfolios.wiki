@@ -39,7 +39,7 @@ I'm proud to present my latest creation, "[Terror of Nightmare](https://game-dev
 
 > ![asdad](https://github.com/user-attachments/assets/7ef4c5af-44a2-4cdd-b74e-cd8f21066ab8)
 > * Project Escape\
-> "Experience "[Project Escape](https://game-dev-hasib.itch.io/project-escape)" - A thrilling action-packed game where your reflexes and strategy are put to the ultimate test.
+> "Experience "[Project Escape](https://game-dev-hasib.itch.io/project-escape)" - A thrilling action-packed game where your reflexes and strategy are put to the ultimate test.\
  In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll embark on a heart-pounding adventure as you run, collect coins, and outsmart a relentless ghost hot on your trail. Every move counts in this immersive experience where danger lurks around every corner. Can you outsmart the specter and emerge victorious?
 
 Features:
