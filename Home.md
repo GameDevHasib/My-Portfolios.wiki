@@ -39,4 +39,4 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 > 🗺️ **Scavenge the Wasteland:** Risk dangerous expeditions for rare resources—high risk, high reward.\
 > 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
 > 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
-> 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.\
+> 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
