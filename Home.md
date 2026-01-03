@@ -10,7 +10,8 @@ A passionate and dedicated game developer with experience in Unreal Engine 4, Un
 > ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
 > * **Infernal Ritual**\
 > "A gripping horror puzzle game set in a sinister world, where players must use their wits and survival instincts to overcome demonic forces and unravel the dark mysteries surrounding an ancient ritual."\
-> Project Link: Infernal Ritual
+> Project Link: [Infernal Ritual](https://drive.google.com/file/d/1qZ0F73PQyrIj315GghuGqvyNBZ1Jj22b/view?usp=sharing)\
+> Project Demo Link: [Infernal Ritual Demo](url) 
 
 ## Project 02
 
