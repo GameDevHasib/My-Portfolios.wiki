@@ -37,14 +37,11 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **[Z The DeathLoop](https://stroyed-studio.itch.io/z-the-death-loop)**\
 > "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."\
-> "🛠️ PREPARE (10–15 Minutes)
-Use the short calm before the storm wisely.
-
-Repair and upgrade your base defenses
-Build walls, traps, and barricades
-Craft weapons, ammo, and survival tools
-Scavenge abandoned cities and camps for wood, metal, parts, and resources
-Every choice matters. Time is limited.
+> "🛠️ PREPARE (10–15 Minutes)\ Use the short calm before the storm wisely.\
+> > Repair and upgrade your base defenses
+> > Build walls, traps, and barricades
+> > Craft weapons, ammo, and survival tools
+> > Scavenge abandoned cities and camps for wood, metal, parts, and resources
 
 🧟 FIGHT (Zombie Waves)
 The horde attacks without mercy.
