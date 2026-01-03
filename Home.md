@@ -4,21 +4,14 @@ _Unreal Engine Game Developer at Stroyed Studio_\
 > \
 A passionate and dedicated game developer with experience in Unreal Engine 4, Unreal Engine 5 and level designing, I excel at collaborating with diverse teams and adapting quickly to new challenges. Committed to continuous learning and self-improvement, I bring a strong work ethic and determination to succeed in the gaming industry. With a solid academic background in Computer Science And Engineering, I am eager to create engaging and immersive gaming experiences. Currently, I am working at **[Stroyed Studio](https://stroyedstudio.com)** as a game developer.
 
+
 ## Project 01
-
-> ![Terrors of Nightmare](https://user-images.githubusercontent.com/130881864/232264871-22c243d1-6d38-472b-9db9-a278ed0051ce.PNG)
-> * **Terrors of Nightmare**\
-> Experience "[Terror of Nightmare](https://game-dev-hasib.itch.io/terror-of-nightmare)" - My Captivating Short Horror Game\
-I'm proud to present my latest creation, "[Terror of Nightmare](https://game-dev-hasib.itch.io/terror-of-nightmare)", a spine-chilling short horror game built with Unreal Engine 4. Join the journey of a tired traveler trapped in a demonic realm, where you must solve enigmatic puzzles to break free from the nightmare. Can you uncover the 4 vital symbols and outwit the demon? Face your fears and dive into "[Terror of Nightmare](https://game-dev-hasib.itch.io/terror-of-nightmare)" today.
-
-
-## Project 02
 
 > ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
 > * **Infernal Ritual**\
 > "A gripping horror puzzle game set in a sinister world, where players must use their wits and survival instincts to overcome demonic forces and unravel the dark mysteries surrounding an ancient ritual."
 
-## Project 03
+## Project 02
 
 > ![asdad](https://github.com/user-attachments/assets/7ef4c5af-44a2-4cdd-b74e-cd8f21066ab8)
 > * **Project Escape**\
@@ -33,7 +26,7 @@ With these dynamic gameplay elements, every run promises new challenges and oppo
 Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/project-escape) today!"
 
 
-## Project 04
+## Project 03
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **[Z The DeathLoop](https://stroyed-studio.itch.io/z-the-death-loop)**\
 > "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."\
