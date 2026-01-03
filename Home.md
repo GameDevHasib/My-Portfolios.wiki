@@ -37,27 +37,11 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **[Z The DeathLoop](https://stroyed-studio.itch.io/z-the-death-loop)**\
 > "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."\
-> "🛠️ PREPARE (10–15 Minutes)\ 
-> Use the short calm before the storm wisely.\
-> > Repair and upgrade your base defenses\
-> > Build walls, traps, and barricades\
-> > Craft weapons, ammo, and survival tools\
-> > Scavenge abandoned cities and camps for wood, metal, parts, and resources\
-
-🧟 FIGHT (Zombie Waves)
-The horde attacks without mercy.
-
-Endless waves of zombies target your base dynamically
-Defend with guns, traps, and smart positioning
-Zombies grow stronger, faster, and deadlier every loop
-One mistake can cost everything
-This is true base defense survival.
-
-🚀 EVOLVE (Progression)
-Survive to grow stronger.
-
-Level up your survivor
-Unlock new weapons, traps, and abilities
-Upgrade gear to match rising difficulty
-Adapt your strategy as the world becomes more hostile
-There is no final wave. Only how long you last."
+> 💥 **Endless Zombie Survival:** Face infinite, escalating waves in a high-replay survival experience.\
+> 🏗️ **Deep Base Building & Defense:** Design, build, and upgrade your fortified base to withstand smarter, stronger hordes.\
+> 🔫 **Action Shooter Combat:** Fast, responsive shooting combined with tactical defense and positioning.\
+> 🧰 **Crafting & Upgrades:** Craft weapons, traps, ammo, and structures using scavenged materials.\
+> 🗺️ **Scavenge the Wasteland:** Risk dangerous expeditions for rare resources—high risk, high reward.\
+> 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
+> 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
+> 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.\
