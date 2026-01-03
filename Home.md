@@ -36,3 +36,4 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 ## Project 04
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **Z The DeathLoop**\
+> "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."
