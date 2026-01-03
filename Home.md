@@ -34,4 +34,5 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 
 
 ## Project 04
+> <img width="2048" height="2048" alt="Logopit_1757761870891" src="https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac" />
 > * **Z The DeathLoop**\
