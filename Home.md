@@ -17,38 +17,37 @@ A passionate and dedicated game developer with experience in Unreal Engine 4, Un
 
 > ![asdad](https://github.com/user-attachments/assets/7ef4c5af-44a2-4cdd-b74e-cd8f21066ab8)
 > * **Project Escape**\
-> "Experience "[Project Escape](https://game-dev-hasib.itch.io/project-escape)" - A thrilling action-packed game where your reflexes and strategy are put to the ultimate test.\
-In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll embark on a heart-pounding adventure as you run, collect coins, and outsmart a relentless ghost hot on your trail. Every move counts in this immersive experience where danger lurks around every corner. Can you outsmart the specter and emerge victorious?\
-Features:\
-**Speed Boosts:** Unleash bursts of speed to outrun the ghost and navigate the landscape faster than ever.\
-**Magnetic Coins:** Harness magnetic powers to attract nearby coins, making collection effortless and rewarding.\
-**Angel Guardians:** Encounter angelic allies throughout your journey. Each angel you meet grants you the ability to temporarily banish the haunting entity, giving you a chance to escape and strategize.\
-**Extra Lives:** Discover extra lives hidden within the game world, allowing you to resurrect when faced with peril from the ghost.\
-With these dynamic gameplay elements, every run promises new challenges and opportunities for triumph. Prepare to navigate through a thrilling landscape filled with excitement and the relentless pursuit of victory.\
-Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/project-escape) today!"
+> Experience "[Project Escape](https://game-dev-hasib.itch.io/project-escape)" - A thrilling action-packed game where your reflexes and strategy are put to the ultimate test.\
+In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll embark on a heart-pounding adventure as you run, collect coins, and outsmart a relentless ghost hot on your trail. Every move counts in this immersive experience where danger lurks around every corner. Can you outsmart the specter and emerge victorious?
+> ### Gameplay Mechanics:
+> > * **Speed Boosts:** Unleash bursts of speed to outrun the ghost and navigate the landscape faster than ever.
+> > * **Magnetic Coins:** Harness magnetic powers to attract nearby coins, making collection effortless and rewarding.
+> > * **Angel Guardians:** Encounter angelic allies throughout your journey. Each angel you meet grants you the ability to temporarily banish the haunting entity, giving you a chance to escape and strategize.
+> > * **Extra Lives:** Discover extra lives hidden within the game world, allowing you to resurrect when faced with peril from the ghost.
 
 
 ## Project 03
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **[Z The DeathLoop](https://stroyed-studio.itch.io/z-the-death-loop)**\
 > "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."\
-> 💥 **Endless Zombie Survival:** Face infinite, escalating waves in a high-replay survival experience.\
-> 🏗️ **Deep Base Building & Defense:** Design, build, and upgrade your fortified base to withstand smarter, stronger hordes.\
-> 🔫 **Action Shooter Combat:** Fast, responsive shooting combined with tactical defense and positioning.\
-> 🧰 **Crafting & Upgrades:** Craft weapons, traps, ammo, and structures using scavenged materials.\
-> 🗺️ **Scavenge the Wasteland:** Risk dangerous expeditions for rare resources—high risk, high reward.\
-> 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
-> 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
-> 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
+> ### Gameplay Mechanics
+> > 💥 **Endless Zombie Survival:** Face infinite, escalating waves in a high-replay survival experience.\
+> > 🏗️ **Deep Base Building & Defense:** Design, build, and upgrade your fortified base to withstand smarter, stronger hordes.\
+> > 🔫 **Action Shooter Combat:** Fast, responsive shooting combined with tactical defense and positioning.\
+> > 🧰 **Crafting & Upgrades:** Craft weapons, traps, ammo, and structures using scavenged materials.\
+> > 🗺️ **Scavenge the Wasteland:** Risk dangerous expeditions for rare resources—high risk, high reward.\
+> > 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
+> > 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
+> > 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
 
 
 ## Project 04
-> ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
+> ![images](https://github.com/user-attachments/assets/7e82f63c-e42b-4dfe-ae9c-21e8aedf8957)
 > * **Gravity Switcher**\
-> "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."\
-> ## Gameplay Mechanics\
-> * Single-click input to make the ball jump.\
-> * Multiple clicks allow the ball to float temporarily in the air.\
-> * Precision-based obstacle navigation.\
-> * Hard paths that require careful control and quick decision-making.\
-> * Increasing difficulty designed to test player reflexes and timing.\
+> "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
+> ### Gameplay Mechanics
+> > * Single-click input to make the ball jump.
+> > * Multiple clicks allow the ball to float temporarily in the air.
+> > * Precision-based obstacle navigation.
+> > * Hard paths that require careful control and quick decision-making.
+> > * Increasing difficulty designed to test player reflexes and timing.
