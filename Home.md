@@ -10,7 +10,7 @@ A passionate and dedicated game developer with experience in Unreal Engine 4, Un
 > ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
 > * **Infernal Ritual**\
 > "Infernal Ritual is a story-driven horror survival game where the player becomes trapped inside a relative’s house after uncovering traces of an ancient and forbidden immortal ritual. As the mystery unfolds, the player must survive escalating paranormal events while searching for a way to escape the cursed location.\
-The narrative centers on disturbing family secrets, tragic past events, and the consequences of rituals that transcended death."\
+The narrative centers on disturbing family secrets, tragic past events, and the consequences of rituals that transcended death."
 > ### Gameplay Mechanics:
 > > * Exploration-driven survival horror gameplay.
 > > * Searching for keys, books, and ritual-related objects to progress.
@@ -38,7 +38,7 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 > ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
 > * **[Z The DeathLoop](https://stroyed-studio.itch.io/z-the-death-loop)**\
 > "The world has fallen. You are one of the last survivors, and your only hope is the fortified base you’re building. Z The Death Loop is a dynamic, stylized Survival game that throws you into an endless cycle of Base-Building, Crafting, and intense Action. The horde never stops, and neither can you."\
-> ### Gameplay Mechanics
+> ### Gameplay Mechanics:
 > > 💥 **Endless Zombie Survival:** Face infinite, escalating waves in a high-replay survival experience.\
 > > 🏗️ **Deep Base Building & Defense:** Design, build, and upgrade your fortified base to withstand smarter, stronger hordes.\
 > > 🔫 **Action Shooter Combat:** Fast, responsive shooting combined with tactical defense and positioning.\
@@ -53,7 +53,7 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 > ![images](https://github.com/user-attachments/assets/7e82f63c-e42b-4dfe-ae9c-21e8aedf8957)
 > * **Gravity Switcher**\
 > "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
-> ### Gameplay Mechanics
+> ### Gameplay Mechanics:
 > > * Single-click input to make the ball jump.
 > > * Multiple clicks allow the ball to float temporarily in the air.
 > > * Precision-based obstacle navigation.
@@ -65,7 +65,7 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 > ![images](https://github.com/user-attachments/assets/81f7807f-c201-4c43-ad49-c60ad00e8341)
 > * **Backroom: The Dark Sacrifice**\
 > "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
-> ### Gameplay Mechanics
+> ### Gameplay Mechanics:
 > > * Single-click input to make the ball jump.
 > > * Multiple clicks allow the ball to float temporarily in the air.
 > > * Precision-based obstacle navigation.
