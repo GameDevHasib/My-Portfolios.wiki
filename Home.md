@@ -19,7 +19,7 @@ The narrative centers on disturbing family secrets, tragic past events, and the 
 > > * Demon encounters involving chase, stealth, and survival mechanics.
 > > * Hiding mechanics, including lockers and safe spots, to evade demonic entities.\
 > Project Link: [Infernal Ritual](https://drive.google.com/file/d/1qZ0F73PQyrIj315GghuGqvyNBZ1Jj22b/view?usp=sharing)\
-> Project Demo Link: [Infernal Ritual Demo](url) 
+> Project Demo Link: [Infernal Ritual Demo](https://drive.google.com/file/d/11i4eIjXEdlQyW2TBKmH9Y6vAxybIieYU/view?usp=sharing) 
 
 ## Project 02
 
