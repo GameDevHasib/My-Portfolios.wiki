@@ -8,7 +8,7 @@ A passionate and dedicated game developer with experience in Unreal Engine 4, Un
 ## Project 01
 
 > ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
-> * **Infernal Ritual**\
+> *** **Infernal Ritual**\**
 > "Infernal Ritual is a story-driven horror survival game where the player becomes trapped inside a relative’s house after uncovering traces of an ancient and forbidden immortal ritual. As the mystery unfolds, the player must survive escalating paranormal events while searching for a way to escape the cursed location.\
 The narrative centers on disturbing family secrets, tragic past events, and the consequences of rituals that transcended death."
 > ### Gameplay Mechanics:
