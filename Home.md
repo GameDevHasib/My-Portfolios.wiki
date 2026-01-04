@@ -9,7 +9,15 @@ A passionate and dedicated game developer with experience in Unreal Engine 4, Un
 
 > ![IR](https://github.com/GameDevHasib/My-Portfolios/assets/130881864/35ad2f81-d48c-4cba-be32-7cc88661d1cf)
 > * **Infernal Ritual**\
-> "A gripping horror puzzle game set in a sinister world, where players must use their wits and survival instincts to overcome demonic forces and unravel the dark mysteries surrounding an ancient ritual."\
+> "Infernal Ritual is a story-driven horror survival game where the player becomes trapped inside a relative’s house after uncovering traces of an ancient and forbidden immortal ritual. As the mystery unfolds, the player must survive escalating paranormal events while searching for a way to escape the cursed location.\
+The narrative centers on disturbing family secrets, tragic past events, and the consequences of rituals that transcended death."\
+> ### Gameplay Mechanics:
+> > * Exploration-driven survival horror gameplay.
+> > * Searching for keys, books, and ritual-related objects to progress.
+> > * Puzzle solving based on environmental clues, notes, and hidden messages.
+> > * Dynamic paranormal events that increase tension and unpredictability.
+> > * Demon encounters involving chase, stealth, and survival mechanics.
+> > * Hiding mechanics, including lockers and safe spots, to evade demonic entities.\
 > Project Link: [Infernal Ritual](https://drive.google.com/file/d/1qZ0F73PQyrIj315GghuGqvyNBZ1Jj22b/view?usp=sharing)\
 > Project Demo Link: [Infernal Ritual Demo](url) 
 
@@ -44,6 +52,18 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 ## Project 04
 > ![images](https://github.com/user-attachments/assets/7e82f63c-e42b-4dfe-ae9c-21e8aedf8957)
 > * **Gravity Switcher**\
+> "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
+> ### Gameplay Mechanics
+> > * Single-click input to make the ball jump.
+> > * Multiple clicks allow the ball to float temporarily in the air.
+> > * Precision-based obstacle navigation.
+> > * Hard paths that require careful control and quick decision-making.
+> > * Increasing difficulty designed to test player reflexes and timing.
+
+
+## Project 05
+> ![images](https://github.com/user-attachments/assets/81f7807f-c201-4c43-ad49-c60ad00e8341)
+> * **Backroom: The Dark Sacrifice**\
 > "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
 > ### Gameplay Mechanics
 > > * Single-click input to make the ball jump.
