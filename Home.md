@@ -40,3 +40,17 @@ Join the chase and experience [Project Escape](https://game-dev-hasib.itch.io/pr
 > 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
 > 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
 > 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
+
+
+## Project 04
+> ![images](https://github.com/user-attachments/assets/8c2f07dd-1039-4d4d-bbc8-ed54188a9eac)
+> * **Gravity Switcher**\
+> "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."\
+> 💥 **Endless Zombie Survival:** Face infinite, escalating waves in a high-replay survival experience.\
+> 🏗️ **Deep Base Building & Defense:** Design, build, and upgrade your fortified base to withstand smarter, stronger hordes.\
+> 🔫 **Action Shooter Combat:** Fast, responsive shooting combined with tactical defense and positioning.\
+> 🧰 **Crafting & Upgrades:** Craft weapons, traps, ammo, and structures using scavenged materials.\
+> 🗺️ **Scavenge the Wasteland:** Risk dangerous expeditions for rare resources—high risk, high reward.\
+> 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
+> 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
+> 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
