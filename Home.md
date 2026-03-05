@@ -48,6 +48,7 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 > > 🎯 **Strategic Resource Management:** Decide between reinforcing defenses or pushing deeper into deadly zones.\
 > > 🎨 **Stylized Visuals:** Bold, clean art style for clear combat readability and a unique identity.\
 > > 🔁 **Endless Replayability:** Every loop is different. Every run is a new challenge.
+> Project Link: [Z The DeathLoop](https://drive.google.com/file/d/1hlJ5OH-RG5QunhEBjbq7GlkkKJHd9Hy3/view?usp=sharing)
 
 
 ## Project 04
