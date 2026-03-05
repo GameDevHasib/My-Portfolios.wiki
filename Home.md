@@ -66,11 +66,13 @@ In [Project Escape](https://game-dev-hasib.itch.io/project-escape), you’ll emb
 ## Project 05
 > ![images](https://github.com/user-attachments/assets/81f7807f-c201-4c43-ad49-c60ad00e8341)
 > * **Backroom: The Dark Sacrifice**\
-> "Gravity Switcher is a challenging arcade game where the player controls a ball using simple click-based input. The core mechanic focuses on precise timing, gravity control, and player skill. The objective is to navigate through obstacles and difficult paths by mastering jump timing and air control."
+> "Backroom: The Dark Sacrifice" is a multiplayer cooperative horror game where players must work together to escape the mysterious Backrooms. The environment is filled with puzzles, hostile entities, and constant tension. Players must explore, solve puzzles collaboratively, and survive while being hunted by ghosts that roam the maze-like corridors."
 > ### Gameplay Mechanics:
-> > * Single-click input to make the ball jump.
-> > * Multiple clicks allow the ball to float temporarily in the air.
-> > * Precision-based obstacle navigation.
-> > * Hard paths that require careful control and quick decision-making.
-> > * Increasing difficulty designed to test player reflexes and timing.\
+> > * Multiplayer replication system to synchronize gameplay across connected players.
+> > * Local server hosting system allowing players to create and join sessions.
+> > * Randomized puzzle generation to increase replayability in each session.
+> > * Puzzle-solving mechanics required to unlock paths and progress through the Backrooms.
+> > * AI behavior system controlling ghost entities that chase and hunt players.
+> > * Decision-making mechanics where player choices affect survival and rescue strategies.
+> > * Exploration-based gameplay within a maze-like Backrooms environment.\
 > Project Link: [Backroom: The Dark Sacrifice](https://drive.google.com/file/d/1rHaoRHsLOgA7qM6JNdFfS1RFLwidN2HN/view?usp=sharing)
